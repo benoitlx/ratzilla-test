@@ -1,0 +1,11 @@
+[package]
+name = "ratzilla-test"
+version = "0.1.0"
+edition = "2024"
+
+[target.'cfg(target_arch = "wasm32")'.dependencies]
+# ratzilla = "0.2.0"
+ratzilla = { path = "../ratzilla" }
+
+[target.'cfg(not(target_arch = "wasm32"))'.dependencies]
+ratatui = "0.29.0"
